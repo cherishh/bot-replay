@@ -37,9 +37,9 @@ export function useChatPlayer(events: ChatEventLog, config: PlayerConfig = {}): 
     (currentEvent?: any) => {
       const baseDelay = config.typingDelay || 100; // 基础延迟100ms
 
-      // 如果是工具调用事件，使用3秒延迟
+      // 如果是工具调用事件，使用1秒延迟
       if (currentEvent && currentEvent.event_type === 'tool_calls') {
-        return 3000 / state.playbackSpeed; // 3秒工具调用等待时间
+        return 1000 / state.playbackSpeed; // 1秒工具调用等待时间
       }
 
       return baseDelay / state.playbackSpeed;

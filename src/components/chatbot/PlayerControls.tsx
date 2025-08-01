@@ -119,7 +119,6 @@ export function PlayerControls({
         {/* 额外信息 */}
         <div className='mt-3 pt-3 border-t border-gray-100'>
           <div className='flex items-center justify-between text-xs text-gray-500'>
-            <div>AI对话事件回放器 | 基于类型安全的事件处理</div>
             <div>
               播放速度: {playbackSpeed}x | 事件: {currentEventIndex}/{totalEvents}
             </div>
