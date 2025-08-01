@@ -31,7 +31,6 @@ export function ChatbotPlayer({ events, className = '' }: ChatbotPlayerProps) {
           <div className='flex items-center justify-between'>
             <div>
               <h1 className='text-xl font-semibold text-gray-900'>🤖 AI对话回放器</h1>
-              <p className='text-sm text-gray-600 mt-1'>基于类型安全的事件回放系统</p>
             </div>
 
             <div className='flex items-center space-x-4 text-sm text-gray-600'>

@@ -30,7 +30,7 @@ export function AIMessage({ message }: AIMessageProps) {
               remarkPlugins={[remarkGfm]}
               components={{
                 // 自定义代码块样式
-                code: ({ node, inline, className, children, ...props }) => {
+                code: ({ node, inline, className, children, ...props }: any) => {
                   if (inline) {
                     return (
                       <code className='px-1 py-0.5 bg-gray-200 text-gray-800 rounded text-xs font-mono' {...props}>
@@ -47,7 +47,7 @@ export function AIMessage({ message }: AIMessageProps) {
                   );
                 },
                 // 自定义链接样式
-                a: ({ node, children, ...props }) => (
+                a: ({ node, children, ...props }: any) => (
                   <a
                     className='text-blue-600 hover:text-blue-800 underline'
                     target='_blank'
@@ -58,58 +58,58 @@ export function AIMessage({ message }: AIMessageProps) {
                   </a>
                 ),
                 // 自定义表格样式
-                table: ({ node, children, ...props }) => (
+                table: ({ node, children, ...props }: any) => (
                   <div className='overflow-x-auto'>
                     <table className='min-w-full border border-gray-300 rounded-md' {...props}>
                       {children}
                     </table>
                   </div>
                 ),
-                th: ({ node, children, ...props }) => (
+                th: ({ node, children, ...props }: any) => (
                   <th className='px-3 py-2 bg-gray-50 border border-gray-300 font-semibold text-left' {...props}>
                     {children}
                   </th>
                 ),
-                td: ({ node, children, ...props }) => (
+                td: ({ node, children, ...props }: any) => (
                   <td className='px-3 py-2 border border-gray-300' {...props}>
                     {children}
                   </td>
                 ),
                 // 自定义列表样式
-                ul: ({ node, children, ...props }) => (
+                ul: ({ node, children, ...props }: any) => (
                   <ul className='list-disc list-inside space-y-1' {...props}>
                     {children}
                   </ul>
                 ),
-                ol: ({ node, children, ...props }) => (
+                ol: ({ node, children, ...props }: any) => (
                   <ol className='list-decimal list-inside space-y-1' {...props}>
                     {children}
                   </ol>
                 ),
                 // 自定义标题样式
-                h1: ({ node, children, ...props }) => (
+                h1: ({ node, children, ...props }: any) => (
                   <h1 className='text-lg font-bold mt-4 mb-2' {...props}>
                     {children}
                   </h1>
                 ),
-                h2: ({ node, children, ...props }) => (
+                h2: ({ node, children, ...props }: any) => (
                   <h2 className='text-base font-bold mt-3 mb-2' {...props}>
                     {children}
                   </h2>
                 ),
-                h3: ({ node, children, ...props }) => (
+                h3: ({ node, children, ...props }: any) => (
                   <h3 className='text-sm font-bold mt-2 mb-1' {...props}>
                     {children}
                   </h3>
                 ),
                 // 自定义段落样式
-                p: ({ node, children, ...props }) => (
+                p: ({ node, children, ...props }: any) => (
                   <p className='mb-2 leading-relaxed' {...props}>
                     {children}
                   </p>
                 ),
                 // 自定义引用样式
-                blockquote: ({ node, children, ...props }) => (
+                blockquote: ({ node, children, ...props }: any) => (
                   <blockquote className='border-l-4 border-gray-300 pl-3 py-1 bg-gray-50 italic' {...props}>
                     {children}
                   </blockquote>
